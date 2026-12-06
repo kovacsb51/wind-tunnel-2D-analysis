@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+results/
+# course material (TU Delft manual, assignment, photo) - not for public distribution
+docs/

@@ -1,0 +1,11 @@
+{
+    "python.analysis.extraPaths": ["${workspaceFolder}/src"],
+    "python.terminal.activateEnvironment": true,
+    "terminal.integrated.env.windows": { "PYTHONPATH": "${workspaceFolder}/src" },
+    "files.exclude": { "**/__pycache__": true },
+    "editor.rulers": [
+        100
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda"
+}
